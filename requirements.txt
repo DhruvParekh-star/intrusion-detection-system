@@ -1,0 +1,8 @@
+streamlit
+pandas
+matplotlib
+scapy
+xlsxwriter
+plotly
+streamlit-autorefresh
+streamlit-js-eval
